@@ -1,6 +1,3 @@
-# awesome-cs2-trading-tools
-Curated list of verified Counter-Strike 2 skin trading tools, marketplace fee comparisons, float checkers, and trade safety resources.
-
 # Awesome CS2 Trading & Market Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of verified Counter-Strike 2 skin trading platforms, marketplace fee comparisons, float databases, and anti-scam security tools.
