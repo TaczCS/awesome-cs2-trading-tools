@@ -44,6 +44,8 @@ Verified platforms for buying, selling, and cashing out CS2 skins.
 
 ## Float Databases & Inspect Tools
 
+- **[KnifeGlove.gg](https://knifeglove.gg)** - Free browser-based 3D CS2 knife and glove combo generator with live market prices, wear/float sliders, and a no-login Steam inventory matcher.
+
 - **[CS2 Skin Wear & Float Values Explained](https://cs2websites.com/guides/cs2-skin-wear-floats)** - Reference guide detailing wear thresholds from Factory New (0.00–0.07) to Battle-Scarred (0.45–1.00) and how float values affect skin patterns.
 
 ---
